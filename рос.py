@@ -18,7 +18,7 @@ from aiogram.types import (
 )
 
 # ================= НАСТРОЙКИ =================
-BOT_TOKEN = "9153578097:AAHjXZFXMNEr1OllRApH8oiXg4qOXKflwEk"
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 ADMIN_USERNAMES = ["kukartseva_aa", "kubanec_kub1"]  # строго в нижнем регистре без @
 DB_NAME = "appeals.db"
 
